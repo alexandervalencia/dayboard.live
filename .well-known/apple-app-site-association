@@ -1,0 +1,15 @@
+{
+  "applinks": {
+    "details": [
+      {
+        "appIDs": ["66KC7PPJA4.com.alexvalencia.dayboard"],
+        "components": [
+          {
+            "/": "/join/*",
+            "comment": "An invite to join a Household: https://dayboard.live/join/<code>."
+          }
+        ]
+      }
+    ]
+  }
+}
